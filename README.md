@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="apps/web/public/paiban-mark.svg" width="84" alt="拍办"><br>
+  <img src="https://assets.onlybuiltcounts.cn/jc/github/paiban/paiban-mark-c9381beb27b8.svg" width="84" alt="拍办"><br>
   <strong>拍办 · Paiban</strong>
 </p>
 
@@ -7,20 +7,20 @@
 
 <p align="center">
   <a href="#快速开始">快速开始</a> ·
-  <a href="https://github.com/yht-4403/yht-4403/releases/download/readme-media/paiban.mp4">下载 13 秒演示</a> ·
+  <a href="https://assets.onlybuiltcounts.cn/jc/github/paiban/paiban-494d6c5d1da2.mp4">观看 13 秒演示</a> ·
   <a href="docs/路演案例/2026-09-06-001-三账号现场演示-操作手册.md">演示手册</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/yht-4403/yht-4403/releases/download/readme-media/paiban.mp4"><img src="https://github.com/yht-4403/yht-4403/releases/download/readme-media/paiban.webp" width="100%" alt="拍办只读示例，从工作台打开待办、查看三份方案和决策记录"></a>
+  <a href="https://assets.onlybuiltcounts.cn/jc/github/paiban/paiban-494d6c5d1da2.mp4"><img src="https://assets.onlybuiltcounts.cn/jc/github/paiban/paiban-preview-9cd85973d664.webp" width="100%" alt="拍办只读示例，从工作台打开待办、查看三份方案和决策记录"></a>
 </p>
 
 ## 核心功能
 
 - **找同事** · 对方的 AI 助手根据授权资料回答并附上出处。点「找本人」，对方可在原对话中接着聊。
-- **分配任务** · AI 汇总进展，建议负责人。由本人确认承接，完成后可生成[任务总结](docs/参赛材料/图片/08-真实AI任务完成总结.png)。
+- **分配任务** · AI 汇总进展，建议负责人。由本人确认承接，完成后可生成[任务总结](https://assets.onlybuiltcounts.cn/jc/github/paiban/summary-b1bfed8a90cc.webp)。
 - **异步开会** · 收集成员意见，由发起人确定参会者和决策。暂不支持音视频通话。
-- **创新探索** · 邀请 1–3 位同事独立提交方案，全员提交后统一公开比较。[查看决策界面](docs/参赛材料/图片/10-创新探索与人工决策.png)
+- **创新探索** · 邀请 1–3 位同事独立提交方案，全员提交后统一公开比较。[查看决策界面](https://assets.onlybuiltcounts.cn/jc/github/paiban/decision-b28b6b34e119.webp)
 - **团队工作池** · 手动选择共享成果，聊天附件和个人资料默认保留在原工作区。
 
 ## 快速开始
@@ -52,6 +52,6 @@ npm run dev
 
 ## 文档与许可
 
-[开发指南](DEVELOPMENT.md) · [工作台](docs/参赛材料/图片/07-工作台待办与工作池.png) · [任务分配](docs/参赛材料/图片/09-任务分配与Agent建议.png) · [路演 PDF](docs/参赛材料/2026-09-05-001-拍办路演-盛弘.pdf) · [路演 PPT](docs/参赛材料/2026-09-05-001-拍办路演-盛弘.pptx)
+[开发指南](DEVELOPMENT.md) · [工作台](https://assets.onlybuiltcounts.cn/jc/github/paiban/workspace-96daa866e875.webp) · [任务分配](https://assets.onlybuiltcounts.cn/jc/github/paiban/assignment-967de32a6c17.webp) · [路演 PDF](docs/参赛材料/2026-09-05-001-拍办路演-盛弘.pdf) · [路演 PPT](docs/参赛材料/2026-09-05-001-拍办路演-盛弘.pptx)
 
 仓库根目录尚未声明开源许可证。第三方代码的来源和许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
