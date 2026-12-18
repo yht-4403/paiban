@@ -17,15 +17,15 @@
 
 ## 核心功能
 
-- **找同事** · 对方的 AI 助手根据授权资料回答并附上出处。点「找本人」，对方可在原对话中接着聊。
-- **分配任务** · AI 汇总进展，建议负责人。由本人确认承接，完成后可生成[任务总结](https://assets.onlybuiltcounts.cn/jc/github/paiban/summary-b1bfed8a90cc.webp)。
-- **异步开会** · 收集成员意见，由发起人确定参会者和决策。暂不支持音视频通话。
+- **找同事** · 对方的 AI 助手依据授权资料代答并附上出处；点击「找本人」，对方可在原对话中继续沟通。
+- **分配任务** · AI 汇总进展并建议负责人，由本人确认承接；完成后可生成[任务总结](https://assets.onlybuiltcounts.cn/jc/github/paiban/summary-b1bfed8a90cc.webp)。
+- **异步开会** · 收集成员意见，由发起人确定参会者与最终决策（暂不支持音视频通话）。
 - **创新探索** · 邀请 1–3 位同事独立提交方案，全员提交后统一公开比较。[查看决策界面](https://assets.onlybuiltcounts.cn/jc/github/paiban/decision-b28b6b34e119.webp)
-- **团队工作池** · 手动选择共享成果，聊天附件和个人资料默认保留在原工作区。
+- **团队工作池** · 手动选择需要共享的成果；聊天附件和个人资料默认保留在原工作区。
 
 ## 快速开始
 
-本地单工作空间演示需要 Node.js 22+ 和 Python 3.9+。使用 AI 问答时，还需在 `.env` 中设置 `ACCORD_LLM_API_KEY`。密钥仅供后端使用。
+只想看效果的话，直接点上方 **13 秒演示**即可。想在自己电脑上跑起来体验，本地演示需要 **Node.js 22+** 和 **Python 3.9+**（只有需要实时 AI 问答时，才需在 `.env` 里配置仅后端使用的 `ACCORD_LLM_API_KEY`）：
 
 ```bash
 git clone https://github.com/yht-4403/paiban.git
@@ -36,7 +36,7 @@ python3 -m venv .venv
 cp -n .env.example .env
 ```
 
-在仓库根目录分别启动后端和前端。
+在仓库根目录分别启动后端和前端：
 
 ```bash
 # 终端 1
@@ -46,12 +46,15 @@ cp -n .env.example .env
 npm run dev
 ```
 
-打开 <http://127.0.0.1:5186>，选择「体验者一」。首次使用时点「演练」，等共享资料就绪后退出引导，再打开右侧的「创新探索」待办即可查看演示中的只读方案。
+打开 <http://127.0.0.1:5186>，选择「体验者一」。首次使用时点击「演练」，等共享资料就绪后退出引导，再打开右侧的「创新探索」待办即可查看演示中的只读方案。
 
-演示组与体验组各有三个固定身份，资料相互隔离。固定身份仅供本地演示，尚未接入生产身份认证。
+## 当前限制
+
+- 演示组与体验组各有 3 个固定身份，资料相互隔离；固定身份仅供本地演示，尚未接入生产身份认证。
+- 异步开会暂不支持音视频通话。
 
 ## 文档与许可
 
 [开发指南](DEVELOPMENT.md) · [工作台](https://assets.onlybuiltcounts.cn/jc/github/paiban/workspace-96daa866e875.webp) · [任务分配](https://assets.onlybuiltcounts.cn/jc/github/paiban/assignment-967de32a6c17.webp) · [路演 PDF](docs/参赛材料/2026-09-05-001-拍办路演-盛弘.pdf) · [路演 PPT](docs/参赛材料/2026-09-05-001-拍办路演-盛弘.pptx)
 
-仓库根目录尚未声明开源许可证。第三方代码的来源和许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+仓库根目录尚未声明开源许可证。第三方代码的来源与许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
